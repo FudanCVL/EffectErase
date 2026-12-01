@@ -63,6 +63,8 @@
    hf download FudanCVL/EffectErase EffectErase.ckpt --local-dir ./
    ```
 
+   `EffectErase.ckpt` is trained on the VOR training set. In the paper, VOR and ROSE evaluations use checkpoints trained on their respective training sets.
+
 3. Run the script
 
    ```bash
